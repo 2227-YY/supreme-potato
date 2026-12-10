@@ -1,0 +1,33 @@
+# ⭐ Office Match Stars! — Fill in the Gaps
+
+Juego educativo interactivo **individual** en HTML, CSS y JavaScript puro para practicar vocabulario de oficina en inglés uniendo cada frase (*Fill in the gaps*) con su pareja correcta.
+
+## ✨ Características
+
+- **Fiel al ejercicio original:** Mantiene las 8 oraciones exactas en inglés (`A ___ is used to...` / `A ___ is a paper that...`) y sus 8 respuestas en inglés.
+- **Mascota animada (*Sunny Coach*):** Un búho interactivo que **brinca de alegría** y felicita cada acierto, o se sacude y ofrece **pistas específicas** cuando la pareja no coincide.
+- **Idioma de pistas intercambiable (`🌐 ES / EN`):** Cambia los mensajes de ayuda de la mascota e interfaz entre español e inglés sin alterar las oraciones ni respuestas en inglés.
+- **Dos modos de interacción:**
+  1. **Clic para unir:** Selecciona una frase y luego su palabra en inglés (o viceversa).
+  2. **Arrastrar y soltar (*Drag & Drop*):** Arrastra la tarjeta de palabra directamente sobre el espacio en blanco de la frase.
+- **Puntuación, racha y estrellitas:**
+  - `+100 pts` por cada pareja correcta + bono de `+25 pts` por racha consecutiva (`🔥`).
+  - Penalización suave de `-15 pts` en errores (nunca baja de `0`).
+  - Barra de **8 estrellitas (`★`)** que se iluminan al avanzar.
+  - Calificación final de **1 a 3 estrellas** según precisión (`90%+` = ⭐⭐⭐, `70%+` = ⭐⭐, `<70%` = ⭐), cronómetro (`⏱️`), confeti y opción de revisar respuestas.
+- **Efectos de sonido integrados (`🔊 / 🔇`):** Generados con Web Audio API, sin archivos externos ni dependencias.
+- **100 % autónomo:** Funciona en un solo archivo `index.html`, incluso sin conexión a internet.
+
+## 📚 Parejas del ejercicio
+
+| # | Oración original | Respuesta en inglés |
+|---|---|---|
+| 1 | A **fax machine** is used to send documents or letters along the telephone line. | `fax machine` |
+| 2 | A **stapler** is used to fasten papers together. | `stapler` |
+| 3 | A **filing cabinet** is used to keeps files in order. | `filing cabinet` |
+| 4 | A **telephone** is used to speak to people who are far away. | `telephone` |
+| 5 | A **bill** is a paper that lists the goods and services received from a company and says how much money we owe them. | `bill` |
+| 6 | A **typewriter** is used to write letters without using a pen. | `typewriter` |
+| 7 | A **answering machine** is used to leave messages when the person you have phoned is not there. | `answering machine` |
+| 8 | A **pay slip** is a paper that says how much money you have earned. | `pay slip` |
+    
